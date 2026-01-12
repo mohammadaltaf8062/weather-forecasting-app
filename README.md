@@ -91,3 +91,5 @@ To use your own API key:
 3. Replace the key in `script.js`:
    ```js
    const API_KEY = "YOUR_API_KEY_HERE";
+
+   GitHub Repo Link - "https://github.com/mohammadaltaf8062/weather-forecasting-app"
