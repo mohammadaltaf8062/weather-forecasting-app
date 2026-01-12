@@ -76,7 +76,7 @@ Weather-Forecast-App/
 
 1. Clone the repository or download the ZIP file
 2. Open the project folder
-3. Open `index.html` in a web browser  
+3. Open `index.html` in web browser  
    *(Live Server recommended for better experience)*
 
 ---
